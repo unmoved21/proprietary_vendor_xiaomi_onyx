@@ -12,4 +12,4 @@ libmialgo_ai_vision.so
 libmiocr.so
 libmiphone_capture_bokeh.so
 libanc_single_bokeh.so
-libSEGModel.so
+libmi266.so
